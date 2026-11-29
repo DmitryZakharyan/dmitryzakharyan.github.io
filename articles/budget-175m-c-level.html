@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как защитить 175 млн ₽ перед C-level: фреймворк из пяти блоков на примере BI-платформы для логистики в ритейле — Дмитрий Георгиевич Захарян</title>
+<meta name="description" content="Инвесткомитет проверяет, окупится ли проект. C-level решает, почему ваш проект важнее всех остальных. Разбираю, из чего собирать защиту, когда сумма большая, а в зале топ-менеджмент.">
+<meta name="author" content="Дмитрий Георгиевич Захарян">
+<link rel="canonical" href="https://dmitryzakharyan.github.io/articles/budget-175m-c-level.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Как защитить 175 млн ₽ перед C-level: фреймворк из пяти блоков на примере BI-платформы для логистики в ритейле">
+<meta property="og:description" content="Инвесткомитет проверяет, окупится ли проект. C-level решает, почему ваш проект важнее всех остальных. Разбираю, из чего собирать защиту, когда сумма большая, а в зале топ-менеджмент."><meta property="og:url" content="https://dmitryzakharyan.github.io/articles/budget-175m-c-level.html">
+<meta property="og:image" content="https://dmitryzakharyan.github.io/articles/img/A02_cover_1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Как защитить 175 млн ₽ перед C-level: фреймворк из пяти блоков на примере BI-платформы для логистики в ритейле", "description": "Инвесткомитет проверяет, окупится ли проект. C-level решает, почему ваш проект важнее всех остальных. Разбираю, из чего собирать защиту, когда сумма большая, а в зале топ-менеджмент.", "image": "https://dmitryzakharyan.github.io/articles/img/A02_cover_1200x630.png", "datePublished": "2026-11-29", "inLanguage": "ru", "author": {"@type": "Person", "name": "Дмитрий Георгиевич Захарян", "url": "https://dmitryzakharyan.github.io/", "jobTitle": "Chief Product Officer"}, "mainEntityOfPage": "https://dmitryzakharyan.github.io/articles/budget-175m-c-level.html"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--page:#141413;--card:#1F1E1D;--line:#3D3D3A;--text:#F0EEE6;--muted:#A3A097;--acc:#D97757}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.top{max-width:760px;margin:0 auto;padding:28px 20px 0;display:flex;justify-content:space-between;gap:12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.top a{color:var(--muted);text-decoration:none}.top a:hover{color:var(--acc)}
+main{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.cover{width:100%;height:auto;border-radius:18px;display:block;margin-bottom:32px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.03em}
+.lead{font-size:20px;color:#CFCBC0;margin:18px 0 10px}
+.meta{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:32px}
+article h2{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:44px 0 14px}
+article h3{font-size:20px;font-weight:800;margin:30px 0 10px;color:var(--acc)}
+article p,article li{font-size:17.5px;color:#E3E0D6} article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px} article li{margin-bottom:8px}
+article blockquote{border-left:3px solid var(--acc);padding-left:16px;margin:0 0 16px}
+figure{margin:28px 0} figure img{width:100%;height:auto;border-radius:14px;display:block}
+table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:15px;display:block;overflow-x:auto}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.cta{margin-top:40px;background:var(--acc);color:#141413;border-radius:18px;padding:26px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.cta b{font-size:20px} .cta a{background:#141413;color:var(--text);text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:700}
+</style></head><body>
+<nav class="top"><a href="../">← Дмитрий Георгиевич Захарян</a><a href="../#cases">Кейсы</a></nav>
+<main>
+<img class="cover" src="img/A02_cover_1200x630.png" alt="Как защитить 175 млн ₽ перед C-level: фреймворк из пяти блоков на примере BI-платформы для логистики в ритейле" width="1200" height="630">
+<h1>Как защитить 175 млн ₽ перед C-level: фреймворк из пяти блоков на примере BI-платформы для логистики в ритейле</h1>
+<p class="lead">Инвесткомитет проверяет, окупится ли проект. C-level решает, почему ваш проект важнее всех остальных. Разбираю, из чего собирать защиту, когда сумма большая, а в зале топ-менеджмент.</p>
+<div class="meta">29 ноября 2026 · Дмитрий Георгиевич Захарян · CPO · FinTech</div>
+<article>
+<p>В прошлой статье я рассказывал, как защитил 45 млн ₽ на валютный сервис в крупном банке перед инвесткомитетом (<a href="https://vc.ru/money/3283147-kak-vstroity-valyutnyy-servis-v-prilozhenie-banka">читать</a>). Следующая защита была почти в четыре раза крупнее и перед другой аудиторией. В крупной ритейл-компании я защищал перед C-level бюджет 175 млн ₽ на два года на BI-платформу для логистики.</p>
+<p>В этот раз не история, а фреймворк. Пять блоков, из которых я собираю защиту большого бюджета, и шаблон одностраничника, который можно взять себе.</p>
+<h2>Чем C-level отличается от инвесткомитета</h2>
+<p>Инвесткомитет проверяет модель: сходятся ли цифры, окупится ли проект, какие риски. Это экзамен.</p>
+<p>C-level решает другую задачу: куда направить ограниченный ресурс компании. Ваш проект сравнивают не с нулём, а со всеми остальными проектами, которые просят тех же денег и тех же людей. Это конкурс.</p>
+<p>Поэтому ответ «проект окупится» на C-level обязателен, но его мало. Нужно ответить ещё на два вопроса: почему именно сейчас и почему это важнее остального.</p>
+<figure><img src="img/A02_ill2_compare.png" alt="инвесткомитет против C-level — Дмитрий Георгиевич Захарян" loading="lazy" width="1200" height="675"></figure>
+
+<h2>Фреймворк: пять блоков защиты</h2>
+<figure><img src="img/A02_ill3_blocks.png" alt="пять блоков — Дмитрий Георгиевич Захарян" loading="lazy" width="1200" height="675"></figure>
+
+<h3>1. Деньги в первой строке</h3>
+<p>Первое, что видит C-level, это одна цифра эффекта и одна цифра бюджета. Без вводных, без истории проекта, без архитектуры.</p>
+<p>В моём кейсе это выглядело так: <strong>MVP оптимизации логистики дал 45 млн ₽ эффекта в месяц, бюджет платформы 175 млн ₽ на два года.</strong> Соотношение считается в голове за секунду, и дальше разговор идёт уже не о том, давать ли деньги.</p>
+<p>Правило: если эффект нельзя показать одной строкой, защита ещё не готова.</p>
+<h3>2. Доказательство на малом масштабе</h3>
+<p>Большой бюджет под обещание просить тяжело. Гораздо сильнее аргумент «вот что уже дал маленький кусок, вот что будет на всём масштабе».</p>
+<p>MVP здесь работает как финансовый инструмент, а не как продуктовая практика: он превращает прогноз в факт. Для C-level разница между «мы ожидаем» и «мы получили» огромная.</p>
+<h3>3. Операционная метрика, которую почувствует каждый</h3>
+<p>Деньги убеждают финансового директора. Остальных членов правления убеждает то, что изменится в работе их людей.</p>
+<p>Для BI-платформы такой метрикой стало время на отчётность: <strong>4 дня → 4 часа</strong>. Эту цифру понимает любой руководитель, у которого команда каждую неделю собирает отчёты вручную.</p>
+<p>Правило: к денежной метрике добавляйте одну операционную. Она переводит проект из «очередная ИТ-система» в «нам станет проще работать».</p>
+<h3>4. Внедрение как часть плана, а не надежда</h3>
+<p>Главный страх C-level в проектах про данные: построим платформу, а пользоваться ей не будут. Отвечать на него нужно планом внедрения, а не обещанием.</p>
+<p>Adoption я считаю метрикой проекта наравне с деньгами: в плане есть цель по доле пользователей, и прогресс по ней отчитывается так же, как по бюджету. В моём кейсе adoption платформы превысил <strong>80%</strong>.</p>
+<h3>5. Горизонт по этапам с точками выхода</h3>
+<p>Два года для топ-менеджмента огромный срок. Бюджет на такой горизонт легче одобрить, если он разбит на этапы, и в конце каждого этапа есть точка, где можно остановиться, ничего не потеряв.</p>
+<p>Это снимает с C-level риск «подписались на 175 млн и уже не можем выйти». Решение становится серией небольших решений, каждое из которых подкреплено результатом предыдущего этапа.</p>
+<h2>Шаблон одностраничника для C-level</h2>
+<figure><img src="img/A02_ill1_onepager.png" alt="одностраничник — Дмитрий Георгиевич Захарян" loading="lazy" width="1200" height="675"></figure>
+
+<table>
+<thead>
+<tr>
+<th>Строка</th>
+<th>Что пишем</th>
+<th>Пример из кейса</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Эффект</td>
+<td>Одна цифра денег в месяц или год</td>
+<td>45 млн ₽ в месяц от MVP</td>
+</tr>
+<tr>
+<td>Бюджет</td>
+<td>Сумма и горизонт</td>
+<td>175 млн ₽ на 2 года</td>
+</tr>
+<tr>
+<td>Доказательство</td>
+<td>Что уже работает и на каких данных</td>
+<td>MVP оптимизации логистики</td>
+</tr>
+<tr>
+<td>Операционная метрика</td>
+<td>Что изменится в работе людей</td>
+<td>Отчётность: 4 дня → 4 часа</td>
+</tr>
+<tr>
+<td>Внедрение</td>
+<td>Цель по adoption и как её достигаем</td>
+<td>80%+</td>
+</tr>
+<tr>
+<td>Этапы</td>
+<td>Точки, где можно остановиться</td>
+<td>Горизонт 2 года, разбитый на этапы</td>
+</tr>
+<tr>
+<td>Почему сейчас</td>
+<td>Цена откладывания решения</td>
+<td>Месяц без платформы = месяц без эффекта MVP</td>
+</tr>
+</tbody>
+</table>
+<h2>Два кейса рядом: что поменялось с ростом суммы</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Банк: валютный сервис</th>
+<th>Ритейл: BI-платформа логистики</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Аудитория</td>
+<td>Инвесткомитет</td>
+<td>C-level</td>
+</tr>
+<tr>
+<td>Бюджет</td>
+<td>45 млн ₽</td>
+<td>175 млн ₽ на 2 года</td>
+</tr>
+<tr>
+<td>Главный аргумент</td>
+<td>Экономика одной операции и охват основного приложения</td>
+<td>Эффект MVP: 45 млн ₽ в месяц</td>
+</tr>
+<tr>
+<td>Результат</td>
+<td>+42 млн ₽ дохода и +1,5 млн пользователей еженедельно</td>
+<td>Отчётность 4 дня → 4 часа, adoption 80%+</td>
+</tr>
+</tbody>
+</table>
+<p>Логика одна и та же: деньги в первой строке, доказательство вместо обещания, сценарии вместо веры. Меняется только вопрос, на который вы отвечаете. Комитету нужно «окупится ли», правлению нужно «почему это, а не другое».</p>
+<h2>Три ошибки, на которых теряют большие бюджеты</h2>
+<ol>
+<li><strong>Начинать с технологии.</strong> Архитектура платформы интересна команде, а не правлению. Технологию показывают в приложении, если спросят.</li>
+<li><strong>Одна сумма на весь срок.</strong> Без этапов и точек выхода большой бюджет выглядит как ставка на всё.</li>
+<li><strong>Молчать про внедрение.</strong> Если вы сами не подняли вопрос adoption, его поднимут за вас, и уже как риск.</li>
+</ol>
+<h2>Коротко</h2>
+<ul>
+<li>C-level сравнивает ваш проект с остальными. Отвечайте не только «окупится», но и «почему сейчас».</li>
+<li>Деньги в первой строке, доказательство на малом масштабе, одна операционная метрика.</li>
+<li>Adoption в плане наравне с бюджетом.</li>
+<li>Большой горизонт режьте на этапы с точками выхода.</li>
+</ul>
+<hr />
+<p><strong>Об авторе.</strong> Дмитрий Георгиевич Захарян — CPO, продуктовый консалтинг (FinTech · AI · Data). Опыт: банковский FinTech, ритейл, IT-интеграция, венчурный фонд.
+Все кейсы и статьи: <a href="https://dmitryzakharyan.github.io">dmitryzakharyan.github.io</a> · Telegram: <a href="https://t.me/DmZaharyan">@DmZaharyan</a></p>
+<p>Читайте также:
+- <a href="https://vc.ru/money/3283147-kak-vstroity-valyutnyy-servis-v-prilozhenie-banka">Приложение в приложении: как я защитил 45 млн ₽ на валютный сервис в банке</a>
+- <a href="./investcommittee-questions.html">10 вопросов инвесткомитета, к которым продакт должен быть готов до защиты</a></p>
+</article>
+<div class="cta"><b>Обсудим ваш продукт или защиту бюджета?</b><a href="https://t.me/DmZaharyan">Telegram @DmZaharyan</a></div>
+</main></body></html>

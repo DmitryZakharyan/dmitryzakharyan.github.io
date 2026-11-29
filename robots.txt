@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dmitryzakharyan.github.io/sitemap.xml

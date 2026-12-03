@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Из R&amp;D в продажи: как вывести AI-продукт на рынок. Опыт портфеля из трёх продуктов и pipeline на 350 млн ₽ — Дмитрий Георгиевич Захарян</title>
+<meta name="description" content="Сделать AI-прототип сегодня может почти любая команда. Продать его корпоративному клиенту гораздо сложнее. Разбираю, что меняется, когда продукт выходит из R&amp;D: метрики, экономика, команда и роль CPO.">
+<meta name="author" content="Дмитрий Георгиевич Захарян">
+<link rel="canonical" href="https://dmitryzakharyan.github.io/articles/ai-products-rd-to-sales.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Из R&amp;D в продажи: как вывести AI-продукт на рынок. Опыт портфеля из трёх продуктов и pipeline на 350 млн ₽">
+<meta property="og:description" content="Сделать AI-прототип сегодня может почти любая команда. Продать его корпоративному клиенту гораздо сложнее. Разбираю, что меняется, когда продукт выходит из R&amp;D: метрики, экономика, команда и роль CPO."><meta property="og:url" content="https://dmitryzakharyan.github.io/articles/ai-products-rd-to-sales.html">
+<meta property="og:image" content="https://dmitryzakharyan.github.io/articles/img/A04_cover_1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Из R&D в продажи: как вывести AI-продукт на рынок. Опыт портфеля из трёх продуктов и pipeline на 350 млн ₽", "description": "Сделать AI-прототип сегодня может почти любая команда. Продать его корпоративному клиенту гораздо сложнее. Разбираю, что меняется, когда продукт выходит из R&D: метрики, экономика, команда и роль CPO.", "image": "https://dmitryzakharyan.github.io/articles/img/A04_cover_1200x630.png", "datePublished": "2026-12-03", "inLanguage": "ru", "author": {"@type": "Person", "name": "Дмитрий Георгиевич Захарян", "url": "https://dmitryzakharyan.github.io/", "jobTitle": "Chief Product Officer"}, "mainEntityOfPage": "https://dmitryzakharyan.github.io/articles/ai-products-rd-to-sales.html"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--page:#0B0F14;--card:#11161D;--line:#222B36;--text:#F2F5F8;--muted:#93A3B5;--acc:#3EE6D1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.top{max-width:760px;margin:0 auto;padding:28px 20px 0;display:flex;justify-content:space-between;gap:12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.top a{color:var(--muted);text-decoration:none}.top a:hover{color:var(--acc)}
+main{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.cover{width:100%;height:auto;border-radius:18px;display:block;margin-bottom:32px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.03em}
+.lead{font-size:20px;color:#C7D1DC;margin:18px 0 10px}
+.meta{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:32px}
+article h2{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:44px 0 14px}
+article h3{font-size:20px;font-weight:800;margin:30px 0 10px;color:var(--acc)}
+article p,article li{font-size:17.5px;color:#DCE3EA} article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px} article li{margin-bottom:8px}
+article blockquote{border-left:3px solid var(--acc);padding-left:16px;margin:0 0 16px}
+figure{margin:28px 0} figure img{width:100%;height:auto;border-radius:14px;display:block}
+table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:15px;display:block;overflow-x:auto}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.cta{margin-top:40px;background:var(--acc);color:#042A26;border-radius:18px;padding:26px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.cta b{font-size:20px} .cta a{background:#0B0F14;color:var(--text);text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:700}
+</style></head><body>
+<nav class="top"><a href="../">← Дмитрий Георгиевич Захарян</a><a href="../#cases">Кейсы</a></nav>
+<main>
+<img class="cover" src="img/A04_cover_1200x630.png" alt="Из R&amp;D в продажи: как вывести AI-продукт на рынок. Опыт портфеля из трёх продуктов и pipeline на 350 млн ₽" width="1200" height="630">
+<h1>Из R&amp;D в продажи: как вывести AI-продукт на рынок. Опыт портфеля из трёх продуктов и pipeline на 350 млн ₽</h1>
+<p class="lead">Сделать AI-прототип сегодня может почти любая команда. Продать его корпоративному клиенту гораздо сложнее. Разбираю, что меняется, когда продукт выходит из R&amp;D: метрики, экономика, команда и роль CPO.</p>
+<div class="meta">3 декабря 2026 · Дмитрий Георгиевич Захарян · CPO · FinTech · AI</div>
+<article>
+<p>В прошлых статьях я писал о том, как защищать бюджеты: <a href="https://vc.ru/money/3283147-kak-vstroity-valyutnyy-servis-v-prilozhenie-banka">45 млн ₽ на валютный сервис перед инвесткомитетом банка</a> и <a href="budget-175m-c-level.html">175 млн ₽ перед C-level в ритейле</a>. Эта статья про обратную задачу: не получить деньги на продукт, а заработать продуктом.</p>
+<p>Сейчас я работаю CPO по контракту и отвечаю за портфель из трёх корпоративных AI-продуктов: product vision, стратегия и P&amp;L. Среди них AI-платформа речевой аналитики на Whisper + GPT и LLM-ассистент для управления задачами. Главная задача была вывести продукты из R&amp;D в промышленную эксплуатацию и коммерческие продажи. Итог на сегодня: <strong>pipeline потенциальных сделок на 350 млн ₽</strong>.</p>
+<p>Ниже пять переходов, через которые проходит AI-продукт на пути от прототипа к контракту, и что на каждом из них должен сделать CPO.</p>
+<figure><img src="img/A04_ill1_path.png" alt="путь AI-продукта из R&D в продажи — Дмитрий Георгиевич Захарян" loading="lazy" width="1200" height="675"></figure>
+
+<h2>Чем R&amp;D отличается от продукта</h2>
+<p>R&amp;D отвечает на вопрос «можно ли это сделать». Продукт отвечает на вопрос «будут ли за это платить и сколько это стоит нам».</p>
+<p>В R&amp;D хорошая новость звучит так: модель работает, демо впечатляет. В продукте хорошая новость звучит иначе: клиент встроил решение в свой процесс, продлевает контракт и готов расширять использование.</p>
+<p>Между этими двумя состояниями и лежит вся работа. Технология на этом пути меняется меньше всего. Меняются метрики, экономика, команда и то, как вы разговариваете с клиентом.</p>
+<figure><img src="img/A04_ill2_compare.png" alt="R&D против продукта — Дмитрий Георгиевич Захарян" loading="lazy" width="1200" height="675"></figure>
+
+<h2>Пять переходов из R&amp;D в продажи</h2>
+<h3>1. От демо к промышленной эксплуатации</h3>
+<p>Корпоративный клиент покупает не модель, а работающий кусок своего процесса. Демо показывает, что технология способна дать результат. Промышленная эксплуатация показывает, что результат будет каждый день, на данных клиента, с понятной ответственностью, если что-то сломалось.</p>
+<p>Правило: пока продукт не работает в реальном процессе хотя бы одного клиента, это всё ещё R&amp;D, сколько бы презентаций ни было.</p>
+<h3>2. От «интересно» к деньгам: метрики продукта, а не модели</h3>
+<p>Точность модели важна команде. Клиенту и собственнику важно другое: сколько продукт зарабатывает и сколько стоит его привлечь и удержать.</p>
+<p>Поэтому я внедрил в портфеле единую систему продуктовых метрик: <strong>retention, LTV/CAC, ARR и P&amp;L</strong> по каждому продукту. Это переводит разговор о трёх разных AI-решениях на один язык денег. Сразу видно, какой продукт тянет портфель, а какой пока живёт на обещаниях.</p>
+<h3>3. Pipeline как метрика продукта</h3>
+<p>В B2B продажи AI-решений длинные, и выручка приходит позже, чем хочется. Если ждать только закрытых сделок, обратная связь о том, нужен ли продукт рынку, приходит через квартал.</p>
+<p>Pipeline потенциальных сделок даёт этот сигнал раньше. Я считаю его метрикой продукта, а не только продаж: он показывает, в каких отраслях и под какие задачи продукт востребован, и куда направлять roadmap. В нашем портфеле pipeline сейчас <strong>350 млн ₽</strong>.</p>
+<p>Важно честно разделять pipeline и выручку. Pipeline это спрос, а не деньги на счёте. Но без него разговор о выручке не начинается.</p>
+<h3>4. Скорость: от гипотезы до релиза</h3>
+<p>Пока продукт в R&amp;D, команда может неделями улучшать модель. Когда появляются клиенты, ценность смещается в скорость: как быстро вы превращаете запрос клиента в работающее изменение.</p>
+<p>Я перестроил Discovery и Delivery в портфеле. Скорость выпуска продуктовых изменений выросла <strong>на 35%</strong>, цикл от гипотезы до релиза сократился. Для клиента это видно сразу: его запрос не уходит в бэклог на полгода.</p>
+<h3>5. Команда: портфель вместо трёх отдельных проектов</h3>
+<p>Три AI-продукта легко превращаются в три независимых проекта, каждый со своими приоритетами и своим пониманием успеха. Это дорого и плохо управляется.</p>
+<p>В портфеле работают <strong>7 кросс-функциональных команд по 10–12 человек, всего больше 70 участников</strong>. Чтобы это работало как портфель, понадобились общие правила: единые метрики, общий ритм планирования и сильная продуктовая функция. Её я собрал сам: лично нанял <strong>17 продакт- и проектных менеджеров</strong>.</p>
+<h2>Чек-лист: готов ли AI-продукт к продажам</h2>
+<table>
+<thead>
+<tr>
+<th>Вопрос</th>
+<th>Ответ «готов»</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Кто платит?</td>
+<td>Назван сегмент клиентов и задача, за которую они платят</td>
+</tr>
+<tr>
+<td>Работает ли в процессе клиента?</td>
+<td>Есть хотя бы одно внедрение в промышленной эксплуатации</td>
+</tr>
+<tr>
+<td>Как считаем деньги?</td>
+<td>Retention, LTV/CAC, ARR и P&amp;L по продукту, а не только точность модели</td>
+</tr>
+<tr>
+<td>Есть ли спрос?</td>
+<td>Pipeline потенциальных сделок растёт и считается регулярно</td>
+</tr>
+<tr>
+<td>Как быстро реагируем?</td>
+<td>Запрос клиента доходит до релиза за понятный срок</td>
+</tr>
+<tr>
+<td>Кто отвечает?</td>
+<td>У продукта есть владелец с ответственностью за P&amp;L</td>
+</tr>
+</tbody>
+</table>
+<h2>Три ошибки, на которых застревают AI-продукты</h2>
+<ol>
+<li><strong>Продавать технологию.</strong> Клиенту не важно, какая модель внутри. Ему важно, какая задача решена и сколько это стоит.</li>
+<li><strong>Мерить успех точностью модели.</strong> Хорошая модель без retention и выручки остаётся дорогим R&amp;D.</li>
+<li><strong>Путать pipeline с выручкой.</strong> Pipeline нужен как ранний сигнал спроса, но решения о масштабировании принимаются по деньгам.</li>
+</ol>
+<figure><img src="img/A04_ill3_numbers.png" alt="портфель AI-продуктов в цифрах — Дмитрий Георгиевич Захарян" loading="lazy" width="1200" height="675"></figure>
+
+<h2>Коротко</h2>
+<ul>
+<li>Из R&amp;D в продажи AI-продукт выводят не технологии, а метрики, экономика и команда.</li>
+<li>Мерьте продукт деньгами: retention, LTV/CAC, ARR, P&amp;L.</li>
+<li>Pipeline — ранняя метрика спроса, по ней правится roadmap.</li>
+<li>Скорость от запроса клиента до релиза важнее ещё одного улучшения модели.</li>
+<li>Несколько AI-продуктов управляйте как портфель: общие метрики, общий ритм, сильная продуктовая функция.</li>
+</ul>
+<hr>
+<p><strong>Об авторе.</strong> Дмитрий Георгиевич Захарян — CPO, продуктовый консалтинг (FinTech · AI · Data). Опыт: банковский FinTech, ритейл, IT-интеграция, венчурный фонд, корпоративные AI-продукты. <a href="../">Все кейсы и статьи</a> · Telegram: <a href="https://t.me/DmZaharyan">@DmZaharyan</a></p>
+<p>Читайте также:</p>
+<ul><li><a href="budget-175m-c-level.html">Как защитить 175 млн ₽ перед C-level: фреймворк из пяти блоков</a></li><li><a href="investcommittee-questions.html">10 вопросов инвесткомитета, к которым продакт должен быть готов до защиты</a></li></ul>
+</article>
+<div class="cta"><b>Выводите AI-продукт на рынок? Обсудим.</b><a href="https://t.me/DmZaharyan">Telegram @DmZaharyan</a></div>
+</main></body></html>
